@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/burger.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&family=Sora:wght@100..800&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="img/fav.png">
+
+  <script src="js/main.js" defer></script>
+  <script src="js/darkmode.js" defer></script>
+  <script src="js/burger.js" defer></script>
+  <script src="js/dialog.js" defer></script>
+
+  <title>SPACE BUDDIES</title>
+</head>
+
+<body id="frontpage">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> SPACEBUDDIES.DK </a>
+      </div>
+
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Vigtigt Udstyr</a></li>
+        <li><a class="menuItem" href="register.html">Join The Mission</a></li>
+        <li><button id="darkmode">Dark mode</button></li>
+      </ul>
+
+    </nav>
+  </header>
+  <section id="main-disclaimer">
+    <div id="main-disclaimer-content">
+      <div>
+        <h1 class="forside">Space Buddies</h1>
+        <p>Velkommen til Space Buddies – din guide til at blive klar på mission.
+          Her lærer du alt om udstyr, træning og teamwork, så du og din hund kan redde galaksen sammen.
+
+          Space Buddies handler ikke om farer – men om mod, venskab og eventyr blandt stjernerne.</p>
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+    <section id="daily">
+
+      <article class="daily_card">
+        <img src="imgs/forsidehund.png" alt="hund">
+        <div class="daily-text">
+          <h2>Vigtigt udstyr</h2>
+          <p></p>
+          <a href="instruction.html" class="cta_btn">Klik her</a>
+        </div>
+      </article>
+
+      <article class="daily_card">
+        <img src="imgs/hundogdreng.png" alt="hund og dreng">
+        <div class="daily-text">
+          <h2>Bliv en del af teamet</h2>
+          <p></p>
+          <a href="register.html" class="cta_btn">Klik her</a>
+        </div>
+      </article>
+
+    </section>
+    <section class="news">
+      <article class="news_card">
+        <h3>Rumbuddies redder galaksen fra kaos</h3>
+        <p>En modig dreng og hans trofaste hund har netop reddet hele universet på en spektakulær rummission, der
+          allerede bliver
+          kaldt den største redningsaktion i galaksens historie.</p>
+        <img src="imgs/artikel1.png" alt="hund og dreng i rummet">
+
+        <dialog id="dialog1" class="pulse">
+
+          <form method="dialog">
+            <h3>Rumbuddies redder galaksen fra kaos</h3>
+            <div>
+              <div>
+                <p>En modig dreng og hans trofaste hund har netop reddet hele universet på en spektakulær rummission,
+                  der allerede bliver
+                  kaldt den største redningsaktion i galaksens historie. Sammen rejste de gennem asteroidebælter, sorte
+                  huller og mystiske
+                  planeter for at stoppe en ustabil energikerne, der truede med at sprænge flere solsystemer i luften.
+                </p>
+                <p>Missionen begyndte som en træningsøvelse, men udviklede sig hurtigt, da deres rumraket opfangede et
+                  nødsignal fra en
+                  fjern planet. Uden at tøve satte de kurs mod faren, hvor de mødte både fjendtlige rumvæsener og
+                  bizarre tyngdefelter.</p>
+                <p>Drengen brugte sin opfindsomhed og teknologi, mens hunden viste sig at være en ægte rumhelt med
+                  skarpe
+                  instinkter og
+                  imponerende mod. Sammen formåede de at deaktivere energikernen i sidste sekund.
+                  Efter missionen er de blevet hyldet som helte på tværs af planeter, og deres historie inspirerer nu
+                  både børn og voksne
+                  til at tro på samarbejde og mod.</p>
+                <p>Selvom de nu er tilbage på Jorden, rygtes det, at nye eventyr allerede venter ude blandt stjernerne.
+                </p>
+              </div>
+              <img src="imgs/artikel1.png" alt="hund og dreng i rummet">
+            </div>
+            <button id="close_btn">Tilbage</button>
+          </form>
+        </dialog>
+
+        <button class="cta_btn" id="cta_open1">Læs mere</button>
+      </article>
+
+      <article class="news_card">
+        <h3>Statsministeren vil sende flere rumhunde i kamp mod galaktisk kriminalitet</h3>
+        <p>Regeringen har fremlagt en ny og opsigtsvækkende plan for at bekæmpe stigende kriminalitet i rummet.
+        </p>
+        <img src="imgs/artikel2.png" alt="pressemøde">
+        <dialog id="dialog2">
+          <form method="dialog">
+            <h3>Statsministeren vil sende flere rumhunde i kamp mod galaktisk kriminalitet</h3>
+            <div>
+              <p>Regeringen har fremlagt en ny og opsigtsvækkende plan for at bekæmpe stigende kriminalitet i rummet.
+                Statsministeren
+                foreslår nu at sende specialtrænede hunde ud i galaksen for at håndtere smugling, rumtyveri og
+                interplanetarisk uro.</p>
+              <p>Ifølge myndighederne er kriminalitet i rummet begyndt at påvirke livet på Jorden, blandt andet gennem
+                ulovlig handel med
+                sjældne ressourcer og mystiske energikilder. Derfor mener regeringen, at der skal handles hurtigt.</p>
+              <p>“Hundene har allerede bevist deres værd,” udtaler statsministeren og henviser til den nylige
+                redningsmission, hvor en
+                dreng og hans hund spillede en afgørende rolle.
+                Forslaget møder dog modstand fra flere rumvæsener, som mener, at Jorden blander sig for meget i
+                galaktiske anliggender.
+                En talsmand fra planeten Zorblax udtaler, at de vil svare igen med egne sikkerhedsstyrker.</p>
+              <p>Debatten fortsætter, men én ting er sikkert: fremtiden for rumlov og orden bliver både spændende og
+                uforudsigelig.</p>
+              <img src="imgs/artikel2.png" alt="pressemøde">
+            </div>
+            <button id="close_btn2">Tilbage</button>
+          </form>
+        </dialog>
+        <button class="cta_btn" id="cta_open2">Læs mere</button>
+      </article>
+      <article class="news_card">
+        <h3>Nyt rumakademi træner næste generation af helte</h3>
+        <p>Efter succesen med de to rumhelte er et nyt rumakademi blevet åbnet for børn og deres kæledyr, der drømmer om
+          eventyr
+          blandt stjernerne.</p>
+        <img src="imgs/artikel3.png" alt="rum akademi">
+        <dialog id="dialog3">
+          <form method="dialog">
+            <h3>Nyt rumakademi træner næste generation af helte</h3>
+            <div>
+              <div>
+                <p>Efter succesen med de to rumhelte er et nyt rumakademi blevet åbnet for børn og deres kæledyr, der
+                  drømmer om
+                  eventyr
+                  blandt stjernerne. Akademiet tilbyder træning i alt fra rumflyvning til samarbejde mellem arter.</p>
+                <p>Her lærer eleverne at navigere i vægtløshed, kommunikere med rumvæsener og håndtere uventede farer i
+                  universet. Særligt
+                  fokus er der på samarbejde, hvor mennesker og dyr arbejder tæt sammen som ét team.
+                  Skolen har allerede fået stor opmærksomhed, og mange børn ser det som deres chance for at følge i
+                  heltenes fodspor.</p>
+                <p>Instruktørerne understreger dog, at det ikke kun handler om eventyr, men også ansvar. “Rummet er
+                  smukt, men også
+                  farligt,” fortæller en lærer på akademiet.</p>
+                <p>Med nye hold, der starter hver måned, er det tydeligt, at interessen for rummet kun vokser – og måske
+                  gemmer den næste
+                  store helt sig allerede blandt eleverne.</p>
+              </div>
+              <img src="imgs/artikel3.png" alt="rum akademi">
+            </div>
+            <button id="close_btn3">Tilbage</button>
+          </form>
+        </dialog>
+        <button class="cta_btn" id="cta_open3">Læs mere</button>
+      </article>
+
+    </section>
+
+  </main>
+
+
+
+
+
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="instruction.html">Vigtigt Udstyr</a></li>
+        <li><a href="register.html">Join The Mission</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+
+</html>

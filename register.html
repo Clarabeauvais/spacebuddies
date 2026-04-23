@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/burger.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&family=Sora:wght@100..800&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="img/fav.png">
+
+  <script src="js/main.js" defer></script>
+  <script src="js/darkmode.js" defer></script>
+  <script src="js/burger.js" defer></script>
+
+  <title>SPACE BUDDIES</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> SPACEBUDDIES.DK </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Vigtigt Udstyr</a></li>
+        <li><a class="menuItem" href="register.html">Join The Mission</a></li>
+
+        <li><button id="darkmode">Dark mode</button></li>
+      </ul>
+
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>JOIN THE MISSION</h1>
+
+    <section id="form-section">
+      <h2 class="kontakt1">Kontaktoplysninger</h2>
+
+      <p class="dinhund">
+        Din hund har sagt ja til missionen. Tør du gøre det samme?
+      </p>
+
+      <form id="webform">
+
+        <fieldset class="kontakt1">
+          <legend>Kontaktoplysninger</legend>
+
+          <div class="form_group">
+            <label for="agentensnavn">Agentens Navn (dit navn)</label><br>
+            <input type="text" id="agentensnavn" name="agentensnavn" required>
+          </div>
+
+          <div class="form_group">
+            <label for="hundnavn">Hvad hedder din firbenede partner in crime?</label><br>
+            <input type="text" id="hundnavn" name="hundnavn" required>
+          </div>
+
+          <div class="form_group">
+            <label for="superkraft">Hvad gør jer til en elite duo?</label><br>
+            <input type="text" id="superkraft" name="superkraft" placeholder="Fx hurtighed">
+          </div>
+
+          <div class="form_group">
+            <label for="adresse">Adresse</label><br>
+            <input type="text" id="adresse" name="adresse" required>
+          </div>
+
+          <div class="form_group">
+            <label for="phonenumber">
+              Telefonnummer - Så vi kan tilkalde jer, når verden har brug for jer!
+            </label><br>
+            <input type="tel" id="phonenumber" name="phonenumber" required>
+          </div>
+
+          <div class="form_group">
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+        </fieldset>
+
+        <fieldset>
+          <legend>Mission</legend>
+
+          <div class="form_group">
+            <label for="mission">Missionstype</label><br>
+            <select name="mission" id="mission">
+              <option value="">Vælg mission</option>
+              <option>Bekæmp kriminalitet</option>
+              <option>Red dyr i nød</option>
+              <option>Stop skurke</option>
+              <option>Andet</option>
+            </select>
+          </div>
+
+          <div class="form_group">
+            <label for="niveau">Erfaringsniveau</label><br>
+            <select name="niveau" id="niveau">
+              <option>Begynder</option>
+              <option>Trænet</option>
+              <option>Elite</option>
+            </select>
+          </div>
+
+          <div class="form_group">
+            <label for="besked">Fortrolig besked</label><br>
+            <textarea name="besked" id="besked" placeholder="Noget vi bør vide om jer?"></textarea>
+          </div>
+
+          <div class="form_group">
+            <span>Er I klar til missionen?</span><br>
+
+            <label for="ja">
+              <input type="radio" id="ja" name="klar" value="Ja">
+              Ja
+            </label>
+
+            <label for="nej">
+              <input type="radio" id="nej" name="klar" value="Nej">
+              Nej
+            </label>
+          </div>
+
+        </fieldset>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <section id="form-opsummering">
+      <h2>Opsummering</h2><br>
+
+      <article>
+        <h3>Din ansøgning:</h3>
+        <p id="sum-navn"></p>
+        <p id="sum-hund"></p>
+        <p id="sum-kraft"></p>
+        <p id="sum-adresse"></p>
+        <p id="sum-nummer"></p>
+        <p id="sum-email"></p>
+        <p id="sum-type"></p>
+        <p id="sum-erfaring"></p>
+        <p id="sum-besked"></p>
+        <p id="sum-klar"></p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="instruction.html">Vigtigt Udstyr</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+
+</html>
